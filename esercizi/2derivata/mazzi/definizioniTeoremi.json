@@ -1,0 +1,168 @@
+   {
+      "titolo": "definizioniTeoremi",
+      "carte": [
+        
+        { 
+            "domanda": "Come si chiama la parte evidenziata in rosso presente nella definizione di derivata? \\[f'(x) = \\lim_{h \\to 0} \\color{red}{}\\dfrac{f(x + h) - f(x)}{h}\\]", 
+            "risposta": "\\[\\dfrac{f(x + h) - f(x)}{h}\\] si definisce <b>rapporto incrementale</b>." 
+        },
+        { 
+            "domanda": "Cosa rappresenta il denominatore del rapporto incrementale? \\[\\dfrac{f(x + h) - f(x)}{\\color{red}{}h}\\]", 
+            "risposta": "Il denominatore \\(\\color{red}{}h\\) è l'<b>incremento dell'input</b> \\(x\\).<br><br><img src=\"mazzi/img/1.png\">" 
+        },
+        { 
+            "domanda": "Cosa rappresenta il numeratore del rapporto incrementale? \\[\\dfrac{\\color{red}{}f(x + h) - f(x)}{h}\\]", 
+            "risposta": "Il numeratore \\(\\color{red}{}f(x + h) - f(x)\\) è l'<b>incremento dell'output</b>.<br><br><img src=\"mazzi/img/2.png\">" 
+        },
+        { 
+            "domanda": "Qual è la definizione di <br>derivata</b> di una funzione \\(f\\) in \\(x\\)?", 
+            "risposta": "La derivata è il limite per \\(h \\to 0\\) del rapporto incrementale.\\[f'(x) = \\lim_{h \\to 0} \\dfrac{f(x + h) - f(x)}{h}\\]" 
+        },
+        { 
+            "domanda": "Come si interpreta graficamente il <b>rapporto incrementale</b> di una funzione?", 
+            "risposta": "Il rapporto incrementale è il <b>coefficiente angolare della retta secante</b> il grafico nei punti \\((x, f(x))\\) e \\((x + h, f(x + h))\\)<br><br><img src=\"mazzi/img/3.png\">" 
+        },
+        { 
+            "domanda": "Come si interpreta graficamente <b>derivata</b> di una funzione in \\(x\\)?", 
+            "risposta": "\\(f'(x)\\) è il <b>coefficiente angolare della retta tangente</b> il grafico nel punto \\((x, f(x))\\)<br><br><img src=\"mazzi/img/4.png\">" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema di Fermat</b>.<br><br><div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\),<br><br>allora \\(f'(c) = 0\\).</div>", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),</span><br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\),<br><br>allora \\(f'(c) = 0\\).</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema di Fermat</b>.<br><br><div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>allora \\(f'(c) = 0\\).</div>", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\),</span><br><br>allora \\(f'(c) = 0\\).</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema di Fermat</b>.<br><br><div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\),<br><br>allora ___________________________</div>", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\). Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\),<br><br>allora <span style=\"color:red\">\\(f'(c) = 0\\).</span></div>" 
+        },
+        { 
+            "domanda": "Quali sono le <b>ipotesi</b> del teorema di Fermat?", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\).<br><br>\\(\\triangleright\\,\\,\\,\\) \\(c \\in (a\\,,\\,\\,b)\\) è un punto di massimo (oppure minimo) relativo per \\(f\\),<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è derivabile in \\(c\\).</div>" 
+        },
+        { 
+            "domanda": "Qual è la <b>tesi</b> del teorema di Fermat?", 
+            "risposta": "\\[f'(c) = 0\\]" 
+        },
+        { 
+            "domanda": "Qual è l'<b>idea della dimostrazione</b> del teorema di Fermat?", 
+            "risposta": "Per dimostrare che \\(f'(c) = 0\\) mostriamo che \\(f'(c) \\leq 0\\) ed allo stesso tempo \\(f'(c) \\geq 0\\).<br><br>Partiamo dall'ipotesi che \\(c\\) è un punto di massimo: \\[f(c + h) \\leq f(c)\\]" 
+        },
+        { 
+            "domanda": "Rappresenta un grafico che illustri il <b>teorema di Fermat</b>.", 
+            "risposta": "Nel punto di massimo relativo \\(c\\) la retta tangente al grafico è orizzontale, cioè \\(f'(c) = 0\\).<br><br><img src=\"mazzi/img/5.png\">" 
+        },
+        { 
+            "domanda": "Qual è la definizione di funzione <b>continua</b> in un punto \\(c\\)?", 
+            "risposta": "Sia \\(f:\\,D \\rightarrow \\mathbb{R}\\) e \\(c \\in D\\). La funzione \\(f\\) si dice <b>continua in \\(c\\)</b> se \\[\\lim_{x \\to c} f(x) = f(c)\\]" 
+        },
+        { 
+            "domanda": "Qual è il <b>significato intuitivo</b> della continuità di una funzione in \\(c\\)?", 
+            "risposta": "I valori che la funzione assume <b>vicino a \\(c\\)</b> sono molto simili al valore che la funzione assume <b>esattamente in \\(c\\)</b>." 
+        },
+        { 
+            "domanda": "Quali sono le <b>condizioni sottintese</b> alla definizione di continuità \\[\\lim_{x \\to c} f(x) = f(c)\\]", 
+            "risposta": "<div style=\"text-align:left\">\\(\\triangleright\\,\\,\\,\\) \\(\\displaystyle \\lim_{x \\to c^{-}} f(x)\\) esiste finito<br><br>\\(\\triangleright\\,\\,\\,\\) \\(\\displaystyle \\lim_{x \\to c^{+}} f(x)\\) esiste finito<br><br>\\(\\triangleright\\,\\,\\,\\) \\(\\displaystyle \\lim_{x \\to c^{-}} f(x) = \\lim_{x \\to c^{+}} f(x)\\)</div>" 
+        },
+        { 
+            "domanda": "Quale proprietà <b>non</b> deve essere verificata perché si abbia una <b>discontinuità di seconda specie</b> in \\(c\\)?", 
+            "risposta": "Almeno uno dei due limiti \\(\\displaystyle \\lim_{x \\to c^{-}} f(x)\\) e \\(\\displaystyle \\lim_{x \\to c^{+}} f(x)\\) <b>non esiste finito</b> (non esiste oppure è infinito)." 
+        },
+        { 
+            "domanda": "Che tipo di discontinuità presenta in \\(c\\) la funzione rappresentata?<br><br><img src=\"mazzi/img/8.png\">", 
+            "risposta": "<b>Discontinuità di seconda specie</b>: il limite da sinistra vale \\(+\\infty\\), quindi non esiste finito." 
+        },
+        { 
+            "domanda": "Quale proprietà <b>non</b> deve essere verificata perché si abbia una <b>discontinuità di salto</b> in \\(c\\)?", 
+            "risposta": "I limiti da sinistra e da destra esistono finiti, ma <b>non coincidono</b>: \\[\\lim_{x \\to c^{-}} f(x) \\neq \\lim_{x \\to c^{+}} f(x)\\]" 
+        },
+        { 
+            "domanda": "Che tipo di discontinuità presenta in \\(c\\) la funzione rappresentata?<br><br><img src=\"mazzi/img/6.png\">", 
+            "risposta": "<b>Discontinuità di salto</b>: i limiti da sinistra (\\(\\ell_1\\)) e da destra (\\(\\ell_2\\)) esistono finiti, ma sono diversi." 
+        },
+        { 
+            "domanda": "Quale proprietà <b>non</b> deve essere verificata perché si abbia una <b>discontinuità eliminabile</b> in \\(c\\)?", 
+            "risposta": "Il limite \\(\\displaystyle \\lim_{x \\to c} f(x)\\) esiste finito, ma <b>non è uguale</b> al valore della funzione: \\[\\lim_{x \\to c} f(x) \\neq f(c)\\]" 
+        },
+        { 
+            "domanda": "Che tipo di discontinuità presenta in \\(c\\) la funzione rappresentata?<br><br><img src=\"mazzi/img/7.png\">", 
+            "risposta": "<b>Discontinuità eliminabile</b>: il limite per \\(x \\to c\\) esiste finito e vale \\(\\ell\\), ma è diverso da \\(f(c)\\)." 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema degli zeri</b>.<br><br><div style=\"text-align:left\">Se<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto,<br><br>allora esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\).</div>", 
+            "risposta": "<div style=\"text-align:left\">Se<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\),</span><br><br>\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto,<br><br>allora esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\).</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema degli zeri</b>.<br><br><div style=\"text-align:left\">Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\),<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>allora esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\).</div>", 
+            "risposta": "<div style=\"text-align:left\">Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\),<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto,</span><br><br>allora esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\).</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema degli zeri</b>.<br><br><div style=\"text-align:left\">Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\),<br><br>\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto,<br><br>allora ___________________________</div>", 
+            "risposta": "<div style=\"text-align:left\">Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\),<br><br>\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto,<br><br>allora <span style=\"color:red\">esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\).</span></div>" 
+        },
+        { 
+            "domanda": "Quali sono le <b>ipotesi</b> del teorema degli zeri?", 
+            "risposta": "<div style=\"text-align:left\">\\(\\triangleright\\,\\,\\,\\) \\(f\\) è una funzione continua in \\([a\\,,\\,\\,b]\\)<br><br>\\(\\triangleright\\,\\,\\,\\) negli estremi dell'intervallo \\(f\\) assume valori di segno opposto</div>" 
+        },
+        { 
+            "domanda": "Qual è la <b>tesi</b> del teorema degli zeri?", 
+            "risposta": "Esiste almeno un valore \\(c \\in (a\\,,\\,\\,b)\\) tale che \\(f(c) = 0\\)." 
+        },
+        { 
+            "domanda": "Rappresenta un grafico che illustri il <b>teorema degli zeri</b>.", 
+            "risposta": "La funzione è continua, \\(f(a) \\lt 0\\) e \\(f(b) \\gt 0\\): il grafico deve attraversare l'asse \\(x\\) in almeno un punto \\(c\\).<br><br><img src=\"mazzi/img/9.png\">" 
+        },
+        { 
+            "domanda": "Come si trova <b>in pratica</b> lo zero di una funzione che soddisfa le ipotesi del teorema degli zeri?", 
+            "risposta": "Con il <b>metodo di bisezione</b>: si divide l'intervallo a metà e si tiene la metà ai cui estremi la funzione ha segno opposto. Ripetendo, gli intervalli si stringono attorno allo zero.<br><br><img src=\"mazzi/img/11.png\">" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema di Weierstrass</b>.<br><br><div style=\"text-align:left\">Se \\(f\\) è una funzione<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>allora ammette sia massimo che minimo.</div>", 
+            "risposta": "<div style=\"text-align:left\">Se \\(f\\) è una funzione<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) definita su \\([a\\,,\\,\\,b]\\)<br><br>\\(\\triangleright\\,\\,\\,\\) continua su \\([a\\,,\\,\\,b]\\),</span><br><br>allora ammette sia massimo che minimo.</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema di Weierstrass</b>.<br><br><div style=\"text-align:left\">Se \\(f\\) è una funzione<br><br>\\(\\triangleright\\,\\,\\,\\) definita su \\([a\\,,\\,\\,b]\\)<br><br>\\(\\triangleright\\,\\,\\,\\) continua su \\([a\\,,\\,\\,b]\\),<br><br>allora ___________________________</div>", 
+            "risposta": "<div style=\"text-align:left\">Se \\(f\\) è una funzione<br><br>\\(\\triangleright\\,\\,\\,\\) definita su \\([a\\,,\\,\\,b]\\)<br><br>\\(\\triangleright\\,\\,\\,\\) continua su \\([a\\,,\\,\\,b]\\),<br><br>allora <span style=\"color:red\">ammette sia massimo che minimo.</span></div>" 
+        },
+        { 
+            "domanda": "Quali sono le <b>ipotesi</b> del teorema di Weierstrass?", 
+            "risposta": "<div style=\"text-align:left\">\\(\\triangleright\\,\\,\\,\\) \\(f\\) è definita su \\([a\\,,\\,\\,b]\\)<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è continua su \\([a\\,,\\,\\,b]\\)</div>" 
+        },
+        { 
+            "domanda": "Qual è la <b>tesi</b> del teorema di Weierstrass?", 
+            "risposta": "La funzione \\(f\\) ammette sia <b>massimo</b> che <b>minimo</b>." 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema dei valori intermedi</b>.<br><br><div style=\"text-align:left\">Sia \\(f:\\,[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\).<br><br>Se<br><br>\\(\\triangleright\\,\\,\\,\\) ___________________________<br><br>allora assume tutti i valori compresi tra \\(f(a)\\) ed \\(f(b)\\).</div>", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:\\,[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\).<br><br>Se<br><br><span style=\"color:red\">\\(\\triangleright\\,\\,\\,\\) \\(f\\) è continua in \\([a\\,,\\,\\,b]\\),</span><br><br>allora assume tutti i valori compresi tra \\(f(a)\\) ed \\(f(b)\\).</div>" 
+        },
+        { 
+            "domanda": "Completa l'enunciato del <b>teorema dei valori intermedi</b>.<br><br><div style=\"text-align:left\">Sia \\(f:\\,[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\).<br><br>Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è continua in \\([a\\,,\\,\\,b]\\),<br><br>allora ___________________________</div>", 
+            "risposta": "<div style=\"text-align:left\">Sia \\(f:\\,[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\).<br><br>Se<br><br>\\(\\triangleright\\,\\,\\,\\) \\(f\\) è continua in \\([a\\,,\\,\\,b]\\),<br><br>allora <span style=\"color:red\">assume tutti i valori compresi tra \\(f(a)\\) ed \\(f(b)\\).</span></div>" 
+        },
+        { 
+            "domanda": "Quali sono le <b>ipotesi</b> del teorema dei valori intermedi?", 
+            "risposta": "\\(f:\\,[a\\,,\\,\\,b] \\longrightarrow \\mathbb{R}\\) è <b>continua</b> in \\([a\\,,\\,\\,b]\\)." 
+        },
+        { 
+            "domanda": "Qual è la <b>tesi</b> del teorema dei valori intermedi?", 
+            "risposta": "La funzione \\(f\\) assume <b>tutti i valori</b> compresi tra \\(f(a)\\) ed \\(f(b)\\)." 
+        },
+        { 
+            "domanda": "Qual è la <b>strategia della dimostrazione</b> del teorema dei valori intermedi?", 
+            "risposta": "Applichiamo il <b>teorema degli zeri</b> alla funzione \\[g(x) = f(x) - v\\] traslazione della funzione \\(f\\) di \\(-v\\) unità." 
+        },
+        { 
+            "domanda": "", 
+            "risposta": "" 
+        }
+
+        
+
+
+      ]
+    }
+
+    
